@@ -1,0 +1,9 @@
+[
+  {"symbol": "HDFCBANK",  "scrip_code": "500180", "name": "HDFC Bank Ltd", "sector": "Bank"},
+  {"symbol": "INFY",      "scrip_code": "500209", "name": "Infosys Ltd", "sector": "IT"},
+  {"symbol": "MARUTI",    "scrip_code": "532500", "name": "Maruti Suzuki India Ltd", "sector": "Auto"},
+  {"symbol": "SUNPHARMA", "scrip_code": "524715", "name": "Sun Pharmaceutical Industries Ltd", "sector": "Pharma"},
+  {"symbol": "LT",        "scrip_code": "500510", "name": "Larsen & Toubro Ltd", "sector": "Capital goods"},
+  {"symbol": "TATASTEEL", "scrip_code": "500470", "name": "Tata Steel Ltd", "sector": "Metals"},
+  {"symbol": "HINDUNILVR","scrip_code": "500696", "name": "Hindustan Unilever Ltd", "sector": "FMCG"}
+]

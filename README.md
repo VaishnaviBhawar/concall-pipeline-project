@@ -59,3 +59,4 @@ Added `quote` on every claim (auditable), `filed_at`, `tone_score` and `verifica
 XBRL parsing, following transcript links, parallel workers, a labelled evaluation set for
 classification and summary accuracy, an entailment check on paraphrases, Docker.
 # concall-pipeline-project
+# concall-pipeline-project

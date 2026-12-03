@@ -1,0 +1,104 @@
+{
+  "company": "Infosys Ltd",
+  "scrip_code": "500209",
+  "nse_symbol": "INFY",
+  "quarter": null,
+  "call_date": "2026-10-23",
+  "source": "BSE",
+  "source_url": "https://www.bseindia.com/",
+  "filed_at": "2026-12-03T19:14:05",
+  "management_commentary": [
+    {
+      "text": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms. AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially. And last quarter, it was at 8.2%. Large deals were another standout at $5.2 bn for the quarter.",
+      "quote": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms. AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially. And last quarter, it was at 8.2%. Large deals were another standout at $5.2 bn for the quarter."
+    },
+    {
+      "text": "Operating margin was stable at 21%. Free cash flow was strong at $928 mn for the quarter.",
+      "quote": "Operating margin was stable at 21%. Free cash flow was strong at $928 mn (Editor’s comment) for the quarter."
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Based on Q2 performance and revised outlook, revenue growth guidance is 1% to 2% YoY in constant currency, and operating margin guidance is 20% to 22% for the year.",
+      "quote": "Based on our Q2 performance and revised outlook for rest of the year, our revenue growth guidance is 1% to 2% YoY.in constant currency terms. Our operating margin guidance remains at 20% to 22% for the year."
+    },
+    {
+      "text": "Based on our Q2 performance and revised outlook for the rest of the year, our revenue growth guidance is 1% to 2% YoY in constant currency terms. Our operating margin guidance remains the same at 20% to 22%.",
+      "quote": "Based on our Q2 performance and revised outlook for the rest of the year, our revenue growth guidance is 1% to 2% YoY in constant currency terms. Our operating margin guidance remains the same at 20% to 22%."
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Financial Services, Energy Utilities, Manufacturing",
+      "notes": "Seeing really strong growth and discretionary growth.",
+      "quote": "For example, in Financial Services or Energy Utilities, or Manufacturing, we see really strong growth and discretionary growth."
+    },
+    {
+      "segment": "North America",
+      "notes": "Impacted by lower discretionary spend and client-specific ramp downs, showing softness.",
+      "quote": "if you look at North America, as I said earlier, there have been certain segments which were impacted because of the lower discretionary spend and the client-specific ramp downs that were mainly from North America, and therefore, you see a softness in North America."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Q2 revenue growth YoY",
+      "value": "1.5%",
+      "context": "Constant currency terms",
+      "quote": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms."
+    },
+    {
+      "metric": "AI revenue share",
+      "value": "10.5%",
+      "context": "Of total revenue in Q2",
+      "quote": "AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially."
+    },
+    {
+      "metric": "Operating margin",
+      "value": "21%",
+      "context": "For Q2",
+      "quote": "Operating margin was stable at 21%."
+    },
+    {
+      "metric": "Free cash flow",
+      "value": "$928 mn",
+      "context": "For the quarter",
+      "quote": "Free cash flow was strong at $928 mn (Editor’s comment) for the quarter."
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Could you help us understand why the guidance was narrowed, explain the margin performance, rupee depreciation benefits, deflation impacts, salary hike impact on H2, AI revenue deal count, and December quarter furloughs?",
+      "answer": "Explained that AI performance was strong at 10.5% of revenue, discussed sector strengths and weaknesses, detailed that guidance was revised due to softer Q2 volume, competitive intensity, and pricing pressure. Jayesh Sanghrajka explained the margin walk including customer support impact and currency tailwinds, and noted that compensation and pricing intensity will be headwinds in H2.",
+      "asked_by": "Meghna Sen",
+      "quote": "So if you look at our guidance, our our last guidance was 1.5% to 3%. We had clearly called out at 1.5%, we expect even more uncertainty. Our Q2 has been softer and our volume continues to remain softer."
+    },
+    {
+      "question": "What changed most in the growth guidance revision versus last quarter?",
+      "answer": "Jayesh Sanghrajka cited lack of pricing expansion due to increased competitive intensity, softer than expected volume growth, and slower discretionary spend in Retail and Hi-Tech sectors.",
+      "asked_by": "Bryan Bergin",
+      "quote": "Jayesh Sanghrajka Hi, Bryan, so if you look at the last couple of years, we have been getting a price increase or RPP increase as we call it. If you look at what we are seeing today is a pricing pressure on the back of competitive intensity, which has increased in the last couple of quarters. And therefore, that pricing expansion that we are expecting at the beginning of the year has not materialized. So that is one impact for sure. We saw softer than expected revenue growth or a volume growth in the quarter. So that was the second reason. And slower discretionary spend in some of the sectors, especially the Retail and Hi- Tech that we called out. So those are the three specific reasons that led to lower than our expected revenue in this quarter."
+    }
+  ],
+  "risks": [
+    {
+      "text": "Pricing pressure due to competitive intensity and higher ask on productivity.",
+      "quote": "We have also seen pricing pressure on the back of competitive intensity and higher ask on productivity."
+    },
+    {
+      "text": "Softness in sectors like Retail and Hi-Tech due to lower discretionary spend.",
+      "quote": "On top of that, as Salil said, some of the sectors, we see softness, Retail, Hi-Tech, where the discretionary is lower than what we are expecting."
+    }
+  ],
+  "tldr": [
+    "Q2 revenue grew 1.5% YoY in constant currency, with AI revenue reaching 10.5% of total revenue after growing 29% sequentially.",
+    "Operating margin remained stable at 21% alongside strong free cash flow of $928 million for the quarter.",
+    "Full-year revenue growth guidance is maintained at 1% to 2% and operating margin guidance at 20% to 22%.",
+    "Risks include competitive pricing pressure, productivity expectations, and softness in sectors like Retail and Hi-Tech."
+  ],
+  "tone_score": 1,
+  "verification": {
+    "claims_verified": 116,
+    "claims_rejected": 19,
+    "chunks": 10
+  }
+}
